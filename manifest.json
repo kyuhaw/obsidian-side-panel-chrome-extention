@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Obsidian Notes",
+  "version": "1.2.6",
+  "description": "Browse and edit Markdown notes with independent per-tab panels and shared or per-tab views.",
+  "minimum_chrome_version": "142",
+  "permissions": ["sidePanel", "clipboardWrite"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Toggle Obsidian notes for this tab",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
