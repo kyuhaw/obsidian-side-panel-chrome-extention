@@ -21,3 +21,7 @@ The extension stores the selected folder handle in the browser profile. Closing 
 - Use the sun/moon button to switch between light and dark themes. Your choice is remembered.
 
 The extension does not send note content to a server. Clicking a web link opens it in a browser tab. Folder access is limited to the vault you select. See [Privacy Policy](PRIVACY.md).
+
+## More
+
+More projects and engineering notes: [Oprekan](https://oprekan.tund.uk/)
